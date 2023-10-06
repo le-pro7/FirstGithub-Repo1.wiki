@@ -1,1 +1,9 @@
-********####  Welcome to the FirstGithub-Repo1 wiki!
+# **Welcome to my first repo1**
+
+## Introduction to git:
+
+### First steps of proceedings:.
+
+google!
+
+
